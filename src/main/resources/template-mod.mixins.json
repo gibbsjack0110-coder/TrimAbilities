@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.gibbs.trimabilities.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "LivingEntityMixin",
+    "PlayerMixin",
+    "PiglinAiMixin",
+    "ItemStackMixin",
+    "VillagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
