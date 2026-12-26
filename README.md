@@ -6,23 +6,33 @@ Works on Fabric 26.3 you need Fabric api too. It runs server-side so it works in
 
 ## What each trim does
 
-- **Netherite:** Strength I
-- **Redstone:** Speed I
-- **Amethyst:** Night Vision 
-- **Iron:** Less knockback 
-- **Copper:** Protects you from lightning damage
-- **Quartz:** Less fire damage 
-- **Resin:** Less fall damage 
-- **Lapis:** More XP 
-- **Gold:** Piglins leave you alone even without gold armor
-- **Diamond:** 10% chance to save armor durability
-- **Emerald:** 10% villager trades cheap
+ Netherite: Strength I.
+ 
+ Redstone: Speed I.
+ 
+ Amethyst: Night Vision. 
+ 
+ Iron: Less knockback.
+ 
+ Copper: Protects you from lightning damage.
+ 
+ Quartz: Less fire damage.
+ 
+ Resin: Less fall damage.
+ 
+ Lapis: More XP.
+ 
+ Gold: Piglins leave you alone even without gold armor.
+ 
+ Diamond: 10% chance to save armor durability.
+ 
+ Emerald: 10% villager trades cheap.
 
 ## Commands
 
-- /trimabilities active - shows which trims you have on right now
-- /trimabilities toggle <trim> - turns a trim perk on or off and saves it
-- /trimabilities reload - reloads the config file without restart
+ /trimabilities active - shows which trims you have on right now
+ /trimabilities toggle <trim> - turns a trim perk on or off and saves it
+ /trimabilities reload - reloads the config file without restart
 
 ## Config
 
