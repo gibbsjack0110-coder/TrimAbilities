@@ -35,3 +35,5 @@ When you launch the game it makes a file at config/trimabilities.json. You can t
 3. Drop the TrimAbilities .jar file in there too and launch the game
 
 Made by Gibbs Jackson A
+
+hope you like my mod :D
