@@ -1,49 +1,37 @@
 # TrimAbilities
 
-**By Gibbs Jackson**
+I made this mod because armor trims look cool but dont actually do anything in vanilla Minecraft. TrimAbilities gives all 11 trim materials a small passive perk so you have a reason to actually use them in survival.
 
-TrimAbilities gives Minecraft's **11 armor trim materials** functional passive abilities, making smithing templates useful for both style and survival. Includes a JSON config file, in-game management commands, and a startup title banner.
+Works on Fabric 26.3 you need Fabric api too. It runs server-side so it works in singleplayer and multiplayer without everyone needing it installed.
 
-## Features
+## What each trim does
 
-| Trim Material | Passive Ability |
-| :--- | :--- |
-| **Netherite** | Grants Strength I |
-| **Redstone** | Grants Speed I |
-| **Amethyst** | Grants Night Vision (no flickering) |
-| **Iron** | Reduces knockback taken (`0.85x` default) |
-| **Copper** | Protects against lightning damage |
-| **Quartz** | Reduces fire damage (`0.85x` default) |
-| **Resin** | Reduces fall damage (`0.75x` default) |
-| **Lapis Lazuli** | Boosts XP gained (`1.15x` default) |
-| **Gold** | Keeps Piglins neutral without needing full gold armor |
-| **Diamond** | Chance to negate armor durability loss (`10%` default) |
-| **Emerald** | Discounts Villager trades (`10%` default) |
+- **Netherite:** Strength I
+- **Redstone:** Speed I
+- **Amethyst:** Night Vision 
+- **Iron:** Less knockback 
+- **Copper:** Protects you from lightning damage
+- **Quartz:** Less fire damage 
+- **Resin:** Less fall damage 
+- **Lapis:** More XP 
+- **Gold:** Piglins leave you alone even without gold armor
+- **Diamond:** 10% chance to save armor durability
+- **Emerald:** 10% villager trades cheap
 
 ## Commands
 
-* `/trimabilities active` — Lists the armor trims you currently have equipped.
-* `/trimabilities toggle <trim>` — Enables or disables a specific trim ability and saves the change to the config.
-* `/trimabilities reload` — Reloads `config/trimabilities.json` without restarting the game.
+- /trimabilities active - shows which trims you have on right now
+- /trimabilities toggle <trim> - turns a trim perk on or off and saves it
+- /trimabilities reload - reloads the config file without restart
 
-## Configuration
+## Config
 
-Settings are automatically generated at `config/trimabilities.json` on first launch. You can toggle the startup title (`showStartupTitle`), enable/disable individual trims under `enabledTrims`, and adjust all numeric multipliers:
+When you launch the game it makes a file at config/trimabilities.json. You can turn single trims on/off, turn of the startup title banner or change any of the numbers/multipliers to balance it how you want
 
-* `ironKnockbackMultiplier` (default: `0.85`)
-* `quartzFireDamageMultiplier` (default: `0.85`)
-* `resinFallDamageMultiplier` (default: `0.75`)
-* `lapisXpMultiplier` (default: `1.15`)
-* `diamondSaveChance` (default: `0.10`)
-* `emeraldDiscountPercent` (default: `0.10`)
+## How to install
 
-## Installation
+1. Install Fabric Loader for 26.3
+2. Put Fabric API in your mods folder
+3. Drop the TrimAbilities .jar file in there too and launch the game
 
-1. Install **Fabric Loader** and **Fabric API** for Minecraft **26.3**.
-2. Download the latest `TrimAbilities` `.jar` file from Releases, Modrinth, or CurseForge.
-3. Place the `.jar` inside your `.minecraft/mods/` folder and launch the game.
-
-## Building from Source
-
-```bash
-./gradlew build
+Made by Gibbs Jackson A
